@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T09:38:28.957Z",
+  "updatedAt": "2026-12-08T11:45:23.300Z",
   "jobs": [
+    {
+      "id": "617b92c0-f22b-11f1-bb01-558a9ba184b0",
+      "title": "[콜로소][경력]Product Designer",
+      "group": "디자인",
+      "task": "프로덕트디자인",
+      "employment": "full_time",
+      "career": "",
+      "url": "https://day1company.ninehire.site/job_posting/Mawb6wxm",
+      "createdAt": "2026-12-07T10:48:47.000Z"
+    },
+    {
+      "id": "f15443b0-f221-11f1-bb01-558a9ba184b0",
+      "title": "[콜로소][경력]백엔드 엔지니어",
+      "group": "개발/IT",
+      "task": "백엔드 개발자",
+      "employment": "full_time",
+      "career": "",
+      "url": "https://day1company.ninehire.site/job_posting/U1a5YwLw",
+      "createdAt": "2026-12-07T10:21:13.000Z"
+    },
     {
       "id": "9acc3ff0-6916-11f1-9a6d-85ad2d0ab120",
       "title": "[콜로소][신입/인턴] Content Builder 콘텐츠 상품 기획자",
