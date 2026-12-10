@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-09T12:30:34.383Z",
+  "updatedAt": "2026-12-10T15:11:44.966Z",
   "jobs": [
+    {
+      "id": "03e85eb0-f44f-11f1-9abd-49152477fad3",
+      "title": "[콜로소][경력]Senior Product Owner",
+      "group": "PO",
+      "task": "product owner",
+      "employment": "full_time",
+      "career": "",
+      "url": "https://day1company.ninehire.site/job_posting/KIcElYHj",
+      "createdAt": "2026-12-10T04:11:36.000Z"
+    },
     {
       "id": "617b92c0-f22b-11f1-bb01-558a9ba184b0",
       "title": "[콜로소][경력]Product Designer",
